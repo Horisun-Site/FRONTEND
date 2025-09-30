@@ -1,0 +1,212 @@
+/* .rel{
+    background-color: black;
+    height: 100vh;
+} */
+
+
+
+.logo{
+    background-color: #15171a;
+    width: 100%;
+    height: 100px;
+    margin-top: 100px;
+}
+
+.rec1{
+    background-color: #15171a;
+    height: 200vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rec1div1{
+    /* background-color: green; */
+    height: 40%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reada{
+    height: 90%;
+    width: 44%;
+    /* background-color: red; */
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+}
+
+.background{
+    height: 90%;
+    width: 35%;
+    /* background-color: gray; */
+    background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0)), url("https://cdn.pixabay.com/photo/2017/09/04/22/53/red-2715835_960_720.jpg");
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.background img{
+    width: 650px;
+    margin-bottom: 125px;
+    margin-left: 100px;
+    border-radius: 15px;
+}
+
+.rowe{
+    display: flex;
+    gap: 5px;
+}
+
+.rowe h2{
+    font-size: 34px;
+    color: white;
+}
+
+.ion{
+    font-style: italic;
+}
+
+/* .electron{
+
+} */
+
+.electron h3{
+    font-size: 24px;
+    /* gap: 20px; */
+    font-weight: 400;
+    color: white;
+}
+
+.colo{
+    /* background-color: antiquewhite; */
+    height: 200px;
+    width: 550px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.balle{
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid lightgray;
+    background-color: #15171a;
+}
+
+.balle:hover{
+    height: 35px;
+    width: 35px;
+}
+
+.balle img{
+    width: 15px;
+}
+
+.now{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.now h5{
+    color: white;
+}
+
+.wedd{
+    /* background-color: blue; */
+    height: 90%;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.asasas{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    /* gap: 200px; */
+}
+
+
+.after{
+    /* background-color: red; */
+    /* background: url("../assets/video.mp4"); */
+    height: 80.5vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.willa{
+    height: 100vh;
+    background-color: #15171a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.willadiv{
+    /* height: 200px; */
+    /* width: 80%; */
+    /* background-color: aquamarine; */
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.willadivsetc h3{
+    font-size: 19px;
+    font-weight: 300;
+}
+
+.se8div44{
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.se8div44div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: aliceblue;
+}
+
+.suck{
+    display: flex;
+    gap: 8px;
+}
+
+.suck1{
+    font-style: italic;
+}
+
+.suck h4{
+    font-size: 50px;
+}
+
+.se8div44div p{
+    font-size: 25px;
+    font-weight: 300;
+}
